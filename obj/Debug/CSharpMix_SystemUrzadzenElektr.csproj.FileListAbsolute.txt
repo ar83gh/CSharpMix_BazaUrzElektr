@@ -1,0 +1,7 @@
+C:\Users\adamr\Desktop\CsharpProj\CSharpMix_SystemUrzadzenElektr\bin\Debug\CSharpMix_SystemUrzadzenElektr.exe.config
+C:\Users\adamr\Desktop\CsharpProj\CSharpMix_SystemUrzadzenElektr\bin\Debug\CSharpMix_SystemUrzadzenElektr.exe
+C:\Users\adamr\Desktop\CsharpProj\CSharpMix_SystemUrzadzenElektr\bin\Debug\CSharpMix_SystemUrzadzenElektr.pdb
+C:\Users\adamr\Desktop\CsharpProj\CSharpMix_SystemUrzadzenElektr\obj\Debug\CSharpMix_SystemUrzadzenElektr.csproj.AssemblyReference.cache
+C:\Users\adamr\Desktop\CsharpProj\CSharpMix_SystemUrzadzenElektr\obj\Debug\CSharpMix_SystemUrzadzenElektr.csproj.CoreCompileInputs.cache
+C:\Users\adamr\Desktop\CsharpProj\CSharpMix_SystemUrzadzenElektr\obj\Debug\CSharpMix_SystemUrzadzenElektr.exe
+C:\Users\adamr\Desktop\CsharpProj\CSharpMix_SystemUrzadzenElektr\obj\Debug\CSharpMix_SystemUrzadzenElektr.pdb
